@@ -1,0 +1,63 @@
+
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap");
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  font-family: 'Inter', sans-serif;
+  @apply bg-transparent;
+}
+
+header {
+  @apply bg-[#0F2027]/80 backdrop-blur-md border-b border-[#76ABAE]/40 shadow-lg transition-all duration-300;
+}
+
+header:hover {
+  @apply bg-[#0F2027]/90;
+}
+
+nav button {
+  @apply transition-all duration-300 transform;
+}
+
+nav button:hover {
+  @apply scale-105 shadow-md;
+}
+
+iframe {
+  @apply transition-opacity duration-500;
+}
+
+footer {
+  @apply bg-[#0F2027]/80 backdrop-blur-md;
+}
+
+footer a {
+  @apply transition-colors duration-300;
+}
+
+/* For smooth transitions */
+* {
+  transition: background-color 0.3s ease;
+}
+
+/* For the iframe to prevent any potential scroll issues */
+html, body {
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+}
+
+/* Custom scrollbar (optional) */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #0B192C;
+}
+::-webkit-scrollbar-thumb {
+  background: #76ABAE;
+  border-radius: 4px;
+}

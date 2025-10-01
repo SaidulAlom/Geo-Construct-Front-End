@@ -1,0 +1,22 @@
+/* Import Tailwind CSS via CDN */
+@import url("https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css");
+
+/* Custom Leaflet styles */
+.leaflet-container {
+  background-color: #FFFFFF;
+}
+
+.leaflet-draw-toolbar,
+.leaflet-draw-actions {
+  background: #FFFFFF !important;
+  border: 1px solid #D3D3D3 !important;
+  border-radius: 4px !important;
+}
+
+.leaflet-draw-actions a {
+  color: #4B5EAA !important;
+}
+
+.leaflet-draw-actions a:hover {
+  background-color: #A3BFFA !important;
+}

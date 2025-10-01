@@ -1,0 +1,96 @@
+.map-container {
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+  }
+  
+  .custom-legend {
+    background: #f9f9f9;
+    padding: 10px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+  }
+  
+  .layer-control {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+  }
+  
+  .layer-control label {
+    font-size: 14px;
+  }
+  
+  .delete-btn {
+    background-color: #e74c3c;
+    color: #fff;
+    border: none;
+    padding: 5px 10px;
+    border-radius: 3px;
+    cursor: pointer;
+  }
+  
+  .delete-btn:hover {
+    background-color: #c0392b;
+  }
+  
+  .upload-input {
+    padding: 5px;
+  }
+  
+  .map-wrapper {
+    flex: 1;
+  }
+  
+  .search-container {
+    position: absolute;
+    top: 10px;
+    left: 50px;
+    background: white;
+    padding: 10px;
+    border-radius: 5px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+    z-index: 1000;
+  }
+  
+  .search-input {
+    width: 200px;
+    padding: 5px;
+    border: 1px solid #ddd;
+    border-radius: 3px;
+  }
+  
+  .search-btn {
+    margin-left: 10px;
+    padding: 5px 10px;
+    background-color: #007bff;
+    color: white;
+    border: none;
+    border-radius: 3px;
+    cursor: pointer;
+  }
+  
+  .search-btn:hover {
+    background-color: #0056b3;
+  }
+  
+
+  /* Custom tooltip styling */
+.tooltip-custom {
+  background-color: #D1E8FF;
+  color: #31363F;
+  border: 1px solid #31363F;
+  border-radius: 4px;
+  padding: 6px 10px;
+  font-size: 14px;
+  font-family: Arial, sans-serif;
+  font-weight: 500;
+}
+
+/* Ensure map container has no default margins */
+.leaflet-container {
+  background-color: #FFFFFF;
+}
